@@ -1,4 +1,4 @@
-module chat-app-golang
+module github.com/Poushali14devv/chat_app
 
 go 1.20
 

@@ -6,8 +6,8 @@ import (
     "net/http"
     "github.com/gorilla/websocket"
     "github.com/gorilla/mux"
-    "chat-app-golang/db"
-    "chat-app-golang/handlers"
+    "github.com/Poushali14devv/chat_app/db"
+    "github.com/Poushali14devv/chat_app/handlers"
     "github.com/joho/godotenv"
 )
 

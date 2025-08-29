@@ -5,7 +5,7 @@ import (
 	"context"
 	"fmt"
 	"log"
-	"chat-app-golang/models"
+	"github.com/Poushali14devv/chat_app/models"
 	"github.com/jinzhu/gorm"
 	"github.com/jackc/pgx/v4"
 	_ "github.com/jinzhu/gorm/dialects/postgres"

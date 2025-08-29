@@ -2,7 +2,7 @@ package handlers
 
 import (
     "log"
-    "chat-app-golang/db"
+    "github.com/Poushali14devv/chat_app/db"
     "context"
     "net/http"
 

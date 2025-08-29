@@ -4,8 +4,8 @@ import (
     "encoding/json"
     "net/http"
     "strconv"
-    "chat-app-golang/db"
-    "chat-app-golang/models"
+    "github.com/Poushali14devv/chat_app/db"
+    "github.com/Poushali14devv/chat_app/models"
     "github.com/dgrijalva/jwt-go"
     "github.com/gorilla/mux"
 )

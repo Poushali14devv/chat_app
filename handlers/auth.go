@@ -3,9 +3,9 @@ package handlers
 import (
 	"encoding/json"
 	"net/http"
-	"chat-app-golang/db"
-	"chat-app-golang/models"
-	"chat-app-golang/utils"
+	"github.com/Poushali14devv/chat_app/db"
+	"github.com/Poushali14devv/chat_app/models"
+	"github.com/Poushali14devv/chat_app/utils"
 )
 
 // RegisterHandler handles user registration
